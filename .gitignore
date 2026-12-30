@@ -16,16 +16,17 @@ __pycache__/
 venv/
 
 # Lean 4 / Lake build outputs
-lean/.lake/
+**/.lake/
 *.olean
 *.ilean
 *.trace
 
 # External downloaded certificate archives (see certificates/README.md)
-certificates/archive_*/
+**/drat_proofs/
 *.cnf
 *.drat
 *.drat.gz
+!**/sample_drats/*.drat.gz
 
 # OS / editor noise
 .DS_Store
