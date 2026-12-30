@@ -1,6 +1,18 @@
+Dual Licensing Notice
+=====================
+
+1. Source Code, Verification Scripts, and Lean 4 Formalizations (`scripts/`, `lean/`):
+   Licensed under the MIT License (below).
+
+2. Manuscripts, LaTeX Sources, and Figures (`papers/`, `certificates/README.md`, `README.md`):
+   Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/
+
+-------------------------------------------------------------------------------
+
 MIT License
 
-Copyright (c) 2026 AI4SGI
+Copyright (c) 2026 AI4SGI Team, Shanghai AI Laboratory
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
